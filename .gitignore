@@ -1,0 +1,31 @@
+# Private or large: never commit
+.venv/
+app/jobs/
+data/*
+!data/README.md
+models/*
+!models/README.md
+features/
+results/
+review/
+backup/
+new videos/
+rules/engineer_rules.json
+*.mp4
+*.mov
+*.m4v
+*.avi
+*.mkv
+*.webm
+*.xlsx
+*.zip
+*.pt
+*.npz
+*.onnx
+*.safetensors
+
+# Made by Python and Windows
+__pycache__/
+*.pyc
+Thumbs.db
+desktop.ini

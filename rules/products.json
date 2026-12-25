@@ -1,0 +1,36 @@
+{
+ "Bed headboard, upholstered": {
+  "parts": ["panel", "side rail", "end rail", "strip", "batten", "frame", "corner", "fabric", "foam"],
+  "learned": true
+ },
+ "Bed side panel, upholstered": {
+  "parts": ["panel", "side rail", "end rail", "strip", "batten", "frame", "corner", "fabric", "foam"],
+  "learned": true
+ },
+ "Sofa, frame carpentry": {
+  "parts": ["frame", "wooden part", "leg", "nail", "screw", "glue"],
+  "learned": false,
+  "steps": {
+   "VA": ["Nailing the frame joint", "Screwing the frame joint"],
+   "ENVA": ["Arranging the parts of the frame", "Turning the frame", "Checking the finished frame"],
+   "NVA": ["Waiting", "Searching for parts or tools"]
+  }
+ },
+ "Sofa, cladding": {
+  "parts": ["frame", "seat", "backrest", "cover", "fabric", "foam", "staple"],
+  "learned": false,
+  "steps": {
+   "VA": ["Stapling the cover to the frame", "Cutting extra fabric"],
+   "ENVA": ["Pulling the cover tight", "Smoothing wrinkles", "Turning the frame"],
+   "NVA": ["Waiting", "Searching for parts or tools"]
+  }
+ },
+ "Wooden chair": {
+  "parts": ["chair", "seat", "backrest", "front leg", "rear leg", "side rail"],
+  "learned": false
+ },
+ "Table": {
+  "parts": ["table", "top panel", "leg", "side rail", "screw"],
+  "learned": false
+ }
+}

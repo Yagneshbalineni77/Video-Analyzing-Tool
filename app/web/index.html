@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video Activity Analysis</title>
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="upload.css">
+<link rel="stylesheet" href="check.css">
+<link rel="stylesheet" href="plan.css">
+</head>
+<body>
+<svg width="0" height="0" style="position: absolute" aria-hidden="true"><defs>
+  <symbol id="i-cladding" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M6 8h24l4 4v5H20l-3 12H8l3-12H6z"/><path d="M20 17l-1 5h-3M28 26v6h7v-6"/></g></symbol>
+  <symbol id="i-carpentry" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M4 30h32v6H4z"/><path d="M20 26V8M14 5h12M20 26l0 4"/><path d="M8 24V12M5.500 9.500h5M32 24V12M29.500 9.500h5"/></g></symbol>
+  <symbol id="i-binding" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M12 6h16l-3 7h-10z"/><path d="M16 13v17l4 6 4-6V13M16 19l8 3M16 25l8 3M20 6v3"/></g></symbol>
+  <symbol id="i-packing" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M5 13l15-7 15 7v15l-15 7-15-7z"/><path d="M5 13l15 7 15-7M20 20v15M12.500 9.500l15 7v6"/></g></symbol>
+  <symbol id="i-left" viewBox="0 0 20 20"><path d="M4 4v5h5M4.500 9A6.500 6.500 0 1 1 4 12.500" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-right" viewBox="0 0 20 20"><path d="M16 4v5h-5M15.500 9A6.500 6.500 0 1 0 16 12.500" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-play" viewBox="0 0 20 20"><path d="M6 3.500v13l11-6.500z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 20 20"><path d="M5 3.500h3.500v13H5zM11.500 3.500H15v13h-3.500z" fill="currentColor"/></symbol>
+  <symbol id="i-sound" viewBox="0 0 20 20"><g fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.500v5h3l4 3.500v-12l-4 3.500zM13 7a4.200 4.200 0 0 1 0 6M15.300 4.700a7.500 7.500 0 0 1 0 10.600"/></g></symbol>
+  <symbol id="i-mute" viewBox="0 0 20 20"><g fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.500v5h3l4 3.500v-12l-4 3.500zM13.500 7.800l4 4.400M17.500 7.800l-4 4.400"/></g></symbol>
+  <symbol id="i-back" viewBox="0 0 20 20"><path d="M12.500 4.500L7 10l5.500 5.500" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-down" viewBox="0 0 20 20"><path d="M10 3v9.500M6 9l4 4 4-4M3.500 16.500h13" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-page" viewBox="0 0 20 20"><path d="M5 2.500h7l3.500 3.500v11.500H5zM11.500 2.500V6.500h4M7.500 10.500h5M7.500 13.500h5" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-compare" viewBox="0 0 20 20"><path d="M3 6.500h12M12 3.500l3 3-3 3M17 13.500H5M8 10.500l-3 3 3 3" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-tick" viewBox="0 0 20 20"><path d="M4 10.500l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>
+<header class="top">
+  <a class="brand" href="#/"><img class="logo" src="logo.png" alt=""><span>Video Activity Analysis</span></a>
+  <nav aria-label="Pages"><a href="#/">Videos</a><a href="#/compare">Compare</a><a href="#/line">Line balance</a><a href="#/tally">Check with the engineer</a></nav>
+</header>
+<p class="banner" id="banner" role="status" hidden></p>
+<main id="main"><p class="loading">Loading...</p></main>
+<div id="tip" role="tooltip" hidden></div>
+<div id="toast" role="status" hidden></div>
+<noscript>This site needs JavaScript. Please turn it on in your browser.</noscript>
+<script src="upload.js"></script>
+<script src="result.js"></script>
+<script src="report.js"></script>
+<script src="check.js"></script>
+<script src="plan.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

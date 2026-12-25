@@ -1,0 +1,20 @@
+/* The main colours. */
+:root {
+  --brand: #305d8c;        /* header, main buttons */
+  --brand-deep: #244970;   /* button hover */
+  --dawn: #f2a154;         /* accents only */
+  --ink: #1c2936;
+  --muted: #5d6a78;
+  --line: #d9e0e8;
+  --page: #f4f7fa;
+  --card: #ffffff;
+  --part: #d3e4f5;         /* panels in the drawings */
+  --part-new: #fde4c8;
+  --bad: #b3261e;
+  --warn: #8f5200;
+  --good: #1c6b45;
+  --bad-bg: #fdeceb;
+  --warn-bg: #fff3e0;
+  --good-bg: #e6f5ec;
+  --font: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
